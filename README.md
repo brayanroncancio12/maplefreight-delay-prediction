@@ -1,6 +1,10 @@
 # MapleFreight Delivery Delay Prediction & Slack Alerts
 
-**AML 3303 – Assessment 1** · Brayan Roncancio (c0966032) · Lambton College
+Warns dispatchers about shipments that are likely to arrive late, and sends the riskiest ones to Slack. The final model catches **177 of 247** late shipments in the test set, compared with 88 for the baseline. About 1 in 2 alerts is a real delay.
+
+**Tools:** Python, pandas, scikit-learn, Slack webhooks
+
+By Brayan Roncancio. Course project for the AI & Machine Learning postgraduate program at Lambton College.
 
 ## Problem
 

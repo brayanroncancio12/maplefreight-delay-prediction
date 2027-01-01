@@ -44,7 +44,7 @@ In this project I built a machine learning model that predicts if a shipment wil
      cp .env.example .env
      ```
    - `.env` is in `.gitignore`, so the webhook is never uploaded to GitHub.
-4. Open `MapleFreight_Delivery_Delay_Prediction_c0966032.ipynb` and run all the cells from top to bottom.
+4. Open `MapleFreight_Delivery_Delay_Prediction.ipynb` and run all the cells from top to bottom.
 
 ## Key findings
 
@@ -109,7 +109,7 @@ I also used the **VS Code autocomplete** while writing code.
 ## Repository structure
 
 ```
-├── MapleFreight_Delivery_Delay_Prediction_c0966032.ipynb   # main notebook
+├── MapleFreight_Delivery_Delay_Prediction.ipynb   # main notebook
 ├── data/maplefreight_delivery_delay_dataset.csv             # dataset
 ├── screenshots/slack_alert.png                              # Slack alert proof
 ├── requirements.txt
